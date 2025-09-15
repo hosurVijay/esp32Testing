@@ -2,9 +2,9 @@
 #include <HTTPClient.h>
 
 // Replace these with real credentials before running on ESP32
-const char* ssid = "Airtel_sudh_6771";
-const char* password = "Varad2011";
-const char* serverUrl = "http://192.168.1.4:3000/api/v1/testData/data";
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
+const char* serverUrl = "http://YOUR_BACKEND_IP:3000/api/v1/testData/data";
 
 void setup() {
   Serial.begin(115200);
