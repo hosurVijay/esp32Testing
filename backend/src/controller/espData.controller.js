@@ -9,9 +9,9 @@ const testData = async (req, res) => {
     }
 
     const data = await EspData.findOneAndUpdate(
-      {}, // match condition (empty = first doc)
+      {},
       { temperature, heartBeat },
-      { new: true, upsert: true } // return updated, create if not exists
+      { new: true, upsert: true }
     );
 
     if (!data) {
